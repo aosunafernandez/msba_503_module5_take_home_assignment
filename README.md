@@ -51,8 +51,8 @@ Images are **not** included in this repository. Add your own:
 
 ```bash
 # 1. Clone the repo
-git clone <this-repo-url>
-cd <repo-folder>
+git clone <git clone https://github.com/aosunafernandez/msba_503_module5_take_home_assignment.git>
+cd <cd msba_503_module5_take_home_assignmen>
 
 # 2. (Optional) create a virtual environment
 python -m venv venv
@@ -85,7 +85,7 @@ Saved to `results/`:
 
 ## Author
 
-<Your name>, MSBA 503
+<Alicia Osuna-Fernandez>, MSBA 503
 
 ## Acknowledgments
 
