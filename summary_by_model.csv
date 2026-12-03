@@ -1,0 +1,4 @@
+Model,avg_time_s,avg_objects,avg_confidence
+DETR,0.553,2.353,0.955
+Faster R-CNN,1.23,2.412,0.863
+YOLOv8n,0.047,1.471,0.78
